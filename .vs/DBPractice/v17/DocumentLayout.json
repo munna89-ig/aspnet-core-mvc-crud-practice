@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dot net\\Code\\DBPractice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\views\\student\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\views\\student\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\views\\patient\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\views\\patient\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\validation\\cgpavalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\validation\\cgpavalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\data\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\data\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\data\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\data\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\data\\umsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\data\\umsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\controllers\\majorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\controllers\\majorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\views\\faculty\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\views\\faculty\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\controllers\\facultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\controllers\\facultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\views\\major\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\views\\major\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|d:\\dot net\\code\\dbpractice\\dbpractice\\data\\entities\\faculty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{376FA58D-E9A2-4FE3-9961-AE09EF6921A8}|DBPractice\\DBPractice.csproj|solutionrelative:dbpractice\\data\\entities\\faculty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "DBPractice\\Views\\Student\\Index.cshtml",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "DBPractice\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T01:55:17.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "DBPractice\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwC0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T01:54:55.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "DBPractice\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "DBPractice\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T06:22:21.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DBPractice\\appsettings.Development.json",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\appsettings.Development.json",
+              "RelativeToolTip": "DBPractice\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-30T05:28:15.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DBPractice\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T04:59:09.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\Student\\Add.cshtml",
+              "RelativeDocumentMoniker": "DBPractice\\Views\\Student\\Add.cshtml",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\Student\\Add.cshtml",
+              "RelativeToolTip": "DBPractice\\Views\\Student\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T03:15:19.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Program.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Program.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Program.cs",
+              "RelativeToolTip": "DBPractice\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T04:59:12.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\Patient\\Index.cshtml",
+              "RelativeDocumentMoniker": "DBPractice\\Views\\Patient\\Index.cshtml",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\Patient\\Index.cshtml",
+              "RelativeToolTip": "DBPractice\\Views\\Patient\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T16:06:59.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "DBPractice\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T19:33:24.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CgpaValidation.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Validation\\CgpaValidation.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Validation\\CgpaValidation.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Validation\\CgpaValidation.cs",
+              "RelativeToolTip": "DBPractice\\Validation\\CgpaValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T19:21:42.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Data\\Entities\\Patient.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Data\\Entities\\Patient.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Data\\Entities\\Patient.cs",
+              "RelativeToolTip": "DBPractice\\Data\\Entities\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T16:06:36.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Controllers\\PatientController.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "DBPractice\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T16:06:28.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Data\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Data\\Entities\\Student.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Data\\Entities\\Student.cs",
+              "RelativeToolTip": "DBPractice\\Data\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T01:51:10.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MajorController.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Controllers\\MajorController.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Controllers\\MajorController.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Controllers\\MajorController.cs",
+              "RelativeToolTip": "DBPractice\\Controllers\\MajorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T11:19:53.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UmsDbContext.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Data\\UmsDbContext.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Data\\UmsDbContext.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Data\\UmsDbContext.cs",
+              "RelativeToolTip": "DBPractice\\Data\\UmsDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T05:37:15.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\Faculty\\Index.cshtml",
+              "RelativeDocumentMoniker": "DBPractice\\Views\\Faculty\\Index.cshtml",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\Faculty\\Index.cshtml",
+              "RelativeToolTip": "DBPractice\\Views\\Faculty\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T06:20:41.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FacultyController.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Controllers\\FacultyController.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Controllers\\FacultyController.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Controllers\\FacultyController.cs",
+              "RelativeToolTip": "DBPractice\\Controllers\\FacultyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T06:10:32.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\appsettings.json",
+              "RelativeDocumentMoniker": "DBPractice\\appsettings.json",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\appsettings.json",
+              "RelativeToolTip": "DBPractice\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-30T05:31:10.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\Major\\Index.cshtml",
+              "RelativeDocumentMoniker": "DBPractice\\Views\\Major\\Index.cshtml",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Views\\Major\\Index.cshtml",
+              "RelativeToolTip": "DBPractice\\Views\\Major\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T11:20:05.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Faculty.cs",
+              "DocumentMoniker": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Data\\Entities\\Faculty.cs",
+              "RelativeDocumentMoniker": "DBPractice\\Data\\Entities\\Faculty.cs",
+              "ToolTip": "D:\\Dot net\\Code\\DBPractice\\DBPractice\\Data\\Entities\\Faculty.cs",
+              "RelativeToolTip": "DBPractice\\Data\\Entities\\Faculty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T05:37:55.889Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

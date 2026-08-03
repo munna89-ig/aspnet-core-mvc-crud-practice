@@ -1,0 +1,22 @@
+﻿@model List<Patient>
+
+<table class="table">
+    <tr>
+        <th>Patient Name</th>
+        <th>Patient Id</th>
+        <th>BMI</th>
+        <th>Lowest Vital Score</th>
+        <th>Total Checkups</th>
+    </tr>
+    
+    @foreach (var i in Model)
+    {
+        <tr>
+            <td>@i.PatientName</td>
+            <td>@i.PatientId</td>
+            <td>@i.Bmi</td>
+            <td>@i.LowestVitalScore</td>
+            <td>@i.TotalCheckups</td>
+        </tr>
+    }
+</table>

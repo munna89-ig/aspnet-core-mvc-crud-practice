@@ -1,0 +1,19 @@
+﻿@model List<Faculty>
+<h4>Faculty List</h4>
+</br>
+<table class="table table-stripped">
+    <tr>
+        <th>ID</th>
+        <th>Title</th>
+    </tr>
+
+    @foreach(var fac in Model)
+    {
+       <tr>
+            <td>@fac.Id</td>
+        
+        
+            <td>@fac.Title</td>
+        </tr>
+    }
+</table>

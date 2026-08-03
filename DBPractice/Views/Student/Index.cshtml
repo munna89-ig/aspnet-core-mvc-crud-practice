@@ -1,0 +1,31 @@
+﻿@model List<Student>
+
+<table class="table table-striped">
+
+    <tr>
+        <th>Student ID</th>
+        <th> Name</th>
+        <th>CGPA</th>
+        <th>Department</th>
+    </tr>
+
+   
+        @foreach(var st in Model)
+        {
+            <tr>
+            <td>@st.StudentId</td>
+            <td>@st.Name</td>
+            <td>@st.Cgpa</td>
+            <td>@st.Department</td>
+            <td>
+                <a asp-action="Delete" asp-controller="Student" asp-route-sid="@st.StudentId">Delete</a>
+            </td>
+            <td>
+                <a asp-action="Add" asp-controller="Student" asp-route-sid="@st.StudentId">Edit</a>
+            </td>
+        </tr>
+        }
+   
+
+
+</table>
